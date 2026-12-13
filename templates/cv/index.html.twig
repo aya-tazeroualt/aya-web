@@ -3,7 +3,14 @@
 {% block title %}CV{% endblock %}
 
 {% block body %}
-<div class="container mt-4 d-print-none"><button onclick="window.print()" class="btn btn-primary">Imprimer mon CV en PDF</button></div>
+<div class="container mt-4 d-print-none">
+    {% if app.request.query.get('nom') %}
+        <p>Merci {{ app.request.query.get('prenom') }} ! Vous pouvez imprimer mon CV.</p>
+        <button onclick="window.print()" class="btn btn-primary">Imprimer mon CV en PDF</button>
+    {% else %}
+        <p>Pour imprimer mon CV en PDF, remplissez d'abord le <a href="{{ path('app_inscription') }}">formulaire d'inscription</a>.</p>
+    {% endif %}
+</div>
 <div class="container mt-5">
 
     <div class="text-center mb-5">
