@@ -1,20 +1,67 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Hello CvController!{% endblock %}
+{% block title %}CV{% endblock %}
 
 {% block body %}
-<style>
-    .example-wrapper { margin: 1em auto; max-width: 800px; width: 95%; font: 18px/1.5 sans-serif; }
-    .example-wrapper code { background: #F5F5F5; padding: 2px 6px; }
-</style>
+<div class="container mt-5">
 
-<div class="example-wrapper">
-    <h1>Hello {{ controller_name }}! ✅</h1>
+    <div class="text-center mb-5">
+        <h1>TAZEROUALT Aya</h1>
+        <h3 class="text-primary">Futur métier : Analyste en cybersécurité</h3>
+        <p class="lead">Je souhaite travailler dans la cybersécurité en m'intéressant aussi à la psychologie, pour comprendre le comportement des cyberattaquants.</p>
+    </div>
 
-    This friendly message is coming from:
-    <ul>
-        <li>Your controller at <code>C:/Users/Admin/Documents/aya-web/src/Controller/CvController.php</code></li>
-        <li>Your template at <code>C:/Users/Admin/Documents/aya-web/templates/cv/index.html.twig</code></li>
+    <h2 class="border-bottom pb-2 mb-3">Formations</h2>
+    <ul class="list-group mb-5">
+        <li class="list-group-item">
+            <strong>2026 - 2029 : BUT Réseaux et Télécommunications</strong><br>
+            IUT de Roanne, 1re année, groupe B2
+        </li>
+        <li class="list-group-item">
+            <strong>2024 : Baccalauréat Sciences Physiques et Chimiques</strong><br>
+            Lycée Ibn Al Khatib, El Hajeb (Maroc), mention Très bien (16/20)
+        </li>
+        <li class="list-group-item">
+            <strong>TCF : niveau B2 en français</strong>
+        </li>
     </ul>
+
+    <h2 class="border-bottom pb-2 mb-3">Expériences Professionnelles</h2>
+    <ul class="list-group mb-5">
+        <li class="list-group-item">
+            <strong>Caissière</strong>, magasin de vêtements (Maroc)<br>
+            Encaissement, accueil et conseil des clients, gestion de la caisse.
+        </li>
+    </ul>
+
+    <h2 class="border-bottom pb-2 mb-3">Compétences</h2>
+    <div class="row mb-5">
+        <div class="col-md-4">
+            <h5>Réseaux et sécurité</h5>
+            <ul>
+                <li>Bases des réseaux (adressage IP, câblage)</li>
+                <li>Sensibilisation à la cybersécurité</li>
+                <li>Linux (commandes de base)</li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <h5>Développement web</h5>
+            <ul>
+                <li>HTML, CSS, Bootstrap</li>
+                <li>Symfony et Twig</li>
+                <li>Git et GitHub</li>
+            </ul>
+        </div>
+        <div class="col-md-4">
+            <h5>Langues et qualités</h5>
+            <ul>
+                <li>Arabe : langue maternelle</li>
+                <li>Français : B2 (TCF)</li>
+                <li>Anglais : niveau avancée</li>
+                <li>Rigoureuse, curieuse, esprit d'équipe</li>
+            </ul>
+        </div>
+    </div>
+
 </div>
 {% endblock %}
