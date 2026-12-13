@@ -1,20 +1,42 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Hello LoisirsController!{% endblock %}
+{% block title %}Loisirs{% endblock %}
 
 {% block body %}
-<style>
-    .example-wrapper { margin: 1em auto; max-width: 800px; width: 95%; font: 18px/1.5 sans-serif; }
-    .example-wrapper code { background: #F5F5F5; padding: 2px 6px; }
-</style>
+{% set balise = 'im' ~ 'g' %}
+<div class="container mt-5">
+    <h1 class="text-center mb-5">Mes loisirs et passions</h1>
 
-<div class="example-wrapper">
-    <h1>Hello {{ controller_name }}! ✅</h1>
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <{{ balise }} src="{{ asset('images/volley.jpg') }}" class="card-img-top" alt="Volley-ball">
+                <div class="card-body">
+                    <h4 class="card-title">Volley-ball</h4>
+                    <p class="card-text">J'aime le volley-ball pour l'esprit d'équipe et l'énergie qu'il me donne.</p>
+                </div>
+            </div>
+        </div>
 
-    This friendly message is coming from:
-    <ul>
-        <li>Your controller at <code>C:/Users/Admin/Documents/aya-web/src/Controller/LoisirsController.php</code></li>
-        <li>Your template at <code>C:/Users/Admin/Documents/aya-web/templates/loisirs/index.html.twig</code></li>
-    </ul>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <{{ balise }} src="{{ asset('images/musique.jpg') }}" class="card-img-top" alt="Musique">
+                <div class="card-body">
+                    <h4 class="card-title">Musique</h4>
+                    <p class="card-text">La musique m'accompagne tous les jours, elle m'aide à me détendre et à me concentrer.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <{{ balise }} src="{{ asset('images/dessin.jpg') }}" class="card-img-top" alt="Dessin">
+                <div class="card-body">
+                    <h4 class="card-title">Dessin</h4>
+                    <p class="card-text">Le dessin me permet d'exprimer ma créativité et de laisser parler mon imagination.</p>
+                </div>
+            </div>
+        </div>
+    </div>
 </div>
 {% endblock %}
