@@ -1,0 +1,27 @@
+{% extends 'base.html.twig' %}
+{% set balise = 'im' ~ 'g' %}
+
+{% block title %}RT3{% endblock %}
+
+{% block body %}
+<div class="container my-5">
+    <h1>RT3 : Créer des outils et applications informatiques pour les R&T</h1>
+    <h2>AC13.01 : Utiliser un système informatique et ses outils</h2>
+
+    <h3>La preuve : capture de mon terminal Linux (R1.08)</h3>
+    <p><strong>Contexte :</strong> module R1.08 (initiation aux systèmes), sur ma machine virtuelle Ubuntu.</p>
+    <p><strong>Description :</strong> sur la capture, on voit mon terminal Linux. J'utilise cd pour aller dans un dossier, mkdir pour créer un dossier, touch pour créer un fichier, ls pour voir ce qu'il y a dedans, et find pour chercher un fichier. Ça prouve que je sais utiliser un système Linux et ses outils sans l'interface graphique.</p>
+    <{{ balise }} src="{{ asset('images/preuve-rt3.png') }}" alt="Capture du terminal Linux" class="img-fluid">
+    <p><strong>Auto-évaluation :</strong> 3</p>
+
+    <h3>Analyse réflexive (méthode de Gibbs)</h3>
+    <p><strong>1. Expérience :</strong> dans le TP2 de R1.08, j'ai utilisé le terminal Linux pour me déplacer dans les dossiers, créer et copier des fichiers, et chercher des fichiers avec la commande find.</p>
+    <p><strong>2. Sentiments :</strong> au début le terminal me faisait un peu peur. Après plusieurs exercices, je me suis sentie plus à l'aise.</p>
+    <p><strong>3. Évaluation :</strong> bien : je sais maintenant utiliser les commandes de base. Moins bien : les méta-caractères (* et ?) et la recherche avancée étaient plus difficiles.</p>
+    <p><strong>4. Analyse :</strong> le terminal demande d'être précis : une petite faute dans une commande et elle ne marche pas. C'est en pratiquant souvent que j'ai progressé.</p>
+    <p><strong>5. Conclusion :</strong> j'ai appris à utiliser Linux avec le terminal. C'est très utile pour la cybersécurité, où on travaille beaucoup en ligne de commande.</p>
+    <p><strong>6. Plan d'action :</strong> continuer à pratiquer avec des exercices, par exemple le jeu GameShell vu en TP1.</p>
+
+    <a href="{{ path('app_competences') }}" class="btn btn-secondary">← Retour aux compétences</a>
+</div>
+{% endblock %}

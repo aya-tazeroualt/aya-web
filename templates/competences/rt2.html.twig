@@ -1,0 +1,27 @@
+{% extends 'base.html.twig' %}
+{% set balise = 'im' ~ 'g' %}
+
+{% block title %}RT2{% endblock %}
+
+{% block body %}
+<div class="container my-5">
+    <h1>RT2 : Connecter les entreprises et les usagers</h1>
+    <h2>AC12.01 : Mesurer, analyser et commenter les signaux</h2>
+
+    <h3>La preuve : diapos 4 et 5 de notre soutenance SAE 1.03 (mesures Wi-Fi)</h3>
+    <p><strong>Contexte :</strong> pendant la SAE 1.03, en groupe de 3, on a mesuré le Wi-Fi eduroam dans 5 bâtiments de l'IUT.</p>
+    <p><strong>Description :</strong> ces diapos montrent comment on a mesuré le Wi-Fi avec l'appareil AirCheck G2 (signal, bruit, SNR) et nos résultats : 29 points sur 33 sont en vert. Ça prouve qu'on sait mesurer et analyser un signal.</p>
+    <{{ balise }} src="{{ asset('images/preuve-rt2.png') }}" alt="Diapo : mesures Wi-Fi" class="img-fluid">
+    <p><strong>Auto-évaluation :</strong> 3</p>
+
+    <h3>Analyse réflexive (méthode de Gibbs)</h3>
+    <p><strong>1. Expérience :</strong> en SAE 1.03, en groupe de 3, on a mesuré le Wi-Fi sur 33 points dans 5 bâtiments avec l'AirCheck G2. On a noté le signal, le bruit et le SNR, puis on a classé chaque point par couleur.</p>
+    <p><strong>2. Sentiments :</strong> au début je ne connaissais pas l'appareil. Après, je l'ai bien maîtrisé et j'étais contente de nos résultats.</p>
+    <p><strong>3. Évaluation :</strong> bien : nos mesures sont complètes et 29 points sur 33 sont en vert. Moins bien : quelques points dehors sont plus faibles.</p>
+    <p><strong>4. Analyse :</strong> on a utilisé nos connaissances sur les signaux (dBm, bruit, SNR). Mesurer avec le même appareil à chaque point nous a donné des résultats fiables.</p>
+    <p><strong>5. Conclusion :</strong> ce projet nous a appris à mesurer et analyser un signal Wi-Fi sur le terrain.</p>
+    <p><strong>6. Plan d'action :</strong> refaire les mêmes mesures après les travaux d'isolation pour comparer.</p>
+
+    <a href="{{ path('app_competences') }}" class="btn btn-secondary">← Retour aux compétences</a>
+</div>
+{% endblock %}

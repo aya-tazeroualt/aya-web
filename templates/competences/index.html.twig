@@ -1,20 +1,14 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Hello CompetencesController!{% endblock %}
+{% block title %}Compétences{% endblock %}
 
 {% block body %}
-<style>
-    .example-wrapper { margin: 1em auto; max-width: 800px; width: 95%; font: 18px/1.5 sans-serif; }
-    .example-wrapper code { background: #F5F5F5; padding: 2px 6px; }
-</style>
+<div class="container my-5 text-center">
+    <h1 class="mb-4">Mes compétences</h1>
+    <p class="mb-4">Choisis une compétence pour voir mon e-portfolio.</p>
 
-<div class="example-wrapper">
-    <h1>Hello {{ controller_name }}! ✅</h1>
-
-    This friendly message is coming from:
-    <ul>
-        <li>Your controller at <code>C:/Users/Admin/Documents/aya-web/src/Controller/CompetencesController.php</code></li>
-        <li>Your template at <code>C:/Users/Admin/Documents/aya-web/templates/competences/index.html.twig</code></li>
-    </ul>
+    <a href="{{ path('app_rt1') }}" class="btn btn-primary btn-lg m-2">RT1 : Administrer les réseaux</a>
+    <a href="{{ path('app_rt2') }}" class="btn btn-primary btn-lg m-2">RT2 : Connecter les entreprises et les usagers</a>
+    <a href="{{ path('app_rt3') }}" class="btn btn-primary btn-lg m-2">RT3 : Créer des outils et applications informatiques</a>
 </div>
 {% endblock %}

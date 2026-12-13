@@ -1,0 +1,27 @@
+{% extends 'base.html.twig' %}
+{% set balise = 'im' ~ 'g' %}
+
+{% block title %}RT1{% endblock %}
+
+{% block body %}
+<div class="container my-5">
+    <h1>RT1 : Administrer les réseaux et l'Internet</h1>
+    <h2>AC11.01 : Maîtriser les lois fondamentales de l'électricité afin d'intervenir sur des équipements de réseaux et télécommunications</h2>
+
+    <h3>La preuve : diapo 10 de notre soutenance SAE 1.03 (devis)</h3>
+    <p><strong>Contexte :</strong> pendant la SAE 1.03, en groupe de 3, on devait faire l'audit Wi-Fi, tester le câblage et faire le devis de la salle G007.</p>
+    <p><strong>Description :</strong> sur cette diapo, on a calculé tout le matériel qu'il faut pour câbler la salle, à partir des longueurs mesurées : 606 m de câble catégorie 6, les prises RJ45, les panneaux et la goulotte. Ça montre qu'on sait choisir le bon matériel pour un réseau et calculer combien il en faut.</p>
+    <{{ balise }} src="{{ asset('images/preuve-rt1.png') }}" alt="Diapo 10 : le devis" class="img-fluid">
+    <p><strong>Auto-évaluation :</strong> 3</p>
+
+    <h3>Analyse réflexive (méthode de Gibbs)</h3>
+    <p><strong>1. Expérience :</strong> en SAE 1.03, en groupe de 3, on a mesuré les câbles de la salle G007. Avec ces mesures, on a fait le devis : le matériel à acheter et le prix. J'ai présenté le devis à la soutenance.</p>
+    <p><strong>2. Sentiments :</strong> au début, j'étais perdue. Mais après, en pratique, j'ai bien maîtrisé le travail.</p>
+    <p><strong>3. Évaluation :</strong> bien : le devis est complet et le prix est raisonnable. Moins bien : on a utilisé les prix d'un seul vendeur (Legrand).</p>
+    <p><strong>4. Analyse :</strong> pour réussir ce devis, on a utilisé nos mesures de la salle et nos connaissances sur les câbles et le matériel réseau. Le travail en groupe nous a permis de partager les tâches, de vérifier nos calculs ensemble et d'avancer plus vite.</p>
+    <p><strong>5. Conclusion :</strong> ce projet nous a appris à faire un devis réseau complet à partir de mesures réelles.</p>
+    <p><strong>6. Plan d'action :</strong> pour le prochain devis, on demandera les prix à plusieurs vendeurs et on les comparera avant de choisir.</p>
+
+    <a href="{{ path('app_competences') }}" class="btn btn-secondary">← Retour aux compétences</a>
+</div>
+{% endblock %}
