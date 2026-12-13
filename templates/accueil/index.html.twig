@@ -1,20 +1,23 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Hello AccueilController!{% endblock %}
+{% block title %}Accueil{% endblock %}
 
 {% block body %}
-<style>
-    .example-wrapper { margin: 1em auto; max-width: 800px; width: 95%; font: 18px/1.5 sans-serif; }
-    .example-wrapper code { background: #F5F5F5; padding: 2px 6px; }
-</style>
+<div class="container mt-5">
 
-<div class="example-wrapper">
-    <h1>Hello {{ controller_name }}! ✅</h1>
+    <div class="text-center mb-5">
+        <h1>TAZEROUALT Aya</h1>
+        <p class="lead">IUT de Roanne - 1re année BUT Réseaux et Télécommunications - groupe B2</p>
+        <p>Étudiante passionnée par la cybersécurité, j'aime comprendre comment protéger les réseaux et les données, et je rêve d'en faire mon métier.</p>
+    </div>
 
-    This friendly message is coming from:
-    <ul>
-        <li>Your controller at <code>C:/Users/Admin/Documents/aya/aya-web-1/src/Controller/AccueilController.php</code></li>
-        <li>Your template at <code>C:/Users/Admin/Documents/aya/aya-web-1/templates/accueil/index.html.twig</code></li>
-    </ul>
+    <div class="card border-primary mb-3">
+        <div class="card-header">Pour en savoir plus</div>
+        <div class="card-body">
+            <p class="card-text">Découvrez mes loisirs, mes passions et mes projets.</p>
+            <a href="{{ path('app_loisirs') }}" class="btn btn-primary">Voir mes loisirs</a>
+        </div>
+    </div>
+
 </div>
 {% endblock %}
