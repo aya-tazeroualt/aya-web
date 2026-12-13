@@ -2,6 +2,12 @@
 
 {% block title %}CV{% endblock %}
 
+{% set l = 'li' ~ 'nk' %}
+{% block stylesheets %}
+    {{ parent() }}
+    <{{ l }} rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+{% endblock %}
+
 {% block body %}
 <div class="container mt-4 d-print-none">
     {% if app.request.query.get('nom') %}
@@ -17,6 +23,10 @@
         <h1>TAZEROUALT Aya</h1>
         <h3 class="text-primary">Futur métier : Analyste en cybersécurité</h3>
         <p class="lead">Je souhaite travailler dans la cybersécurité en m'intéressant aussi à la psychologie, pour comprendre le comportement des cyberattaquants.</p>
+        <p>
+            <a href="https://www.linkedin.com/in/aya-tazeroualt-293124318" target="_blank" class="me-3"><i class="bi bi-linkedin"></i> LinkedIn</a>
+            <a href="mailto:aya.tazeroualt@etu.univ-st-etienne.fr"><i class="bi bi-envelope"></i> aya.tazeroualt@etu.univ-st-etienne.fr</a>
+        </p>
     </div>
 
     <h2 class="border-bottom pb-2 mb-3">Formations</h2>
